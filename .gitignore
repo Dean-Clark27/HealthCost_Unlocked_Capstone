@@ -25,3 +25,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# API Key for OpenAI for Backend Calls
+OPENAI_API_KEY
